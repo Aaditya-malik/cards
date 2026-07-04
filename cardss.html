@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Note Card Stack</title>
+    <link rel="stylesheet" href="cardss.css">
+</head>
+<body>
+
+    <div class="wrapper">
+
+        <div class="controls">
+            <button id="added">+</button>
+            <button id="up">↑</button>
+            <button id="down">↓</button>
+        </div>
+
+        <div class="stack">
+
+            <div class="card shadow-3"></div>
+            <div class="card shadow-2"></div>
+            <div class="card shadow-1"></div>
+
+            <div class="card active-card">
+
+                <div class="profile">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300" alt="">
+                </div>
+
+                <h2>Fatima Uma</h2>
+
+                <div class="info">
+                    <div>
+                        <p>Home Town</p>
+                        <span>Singapore</span>
+                    </div>
+
+                    <div>
+                        <p>Bookings</p>
+                        <span>3 Times</span>
+                    </div>
+                </div>
+
+                <div class="actions">
+                    <button class="call-btn">📞 Call</button>
+                    <button class="msg-btn">Message</button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="colors">
+            <span class="black"></span>
+            <span class="purple"></span>
+            <span class="orange"></span>
+            <span class="green"></span>
+        </div>
+
+    </div>
+
+    <!-- Hidden Form -->
+
+    <div id="form-modal">
+
+        <form id="note-form">
+
+            <h2>New Call</h2>
+
+            <label>Image URL</label>
+            <input id="image"  value="image" required type="text" placeholder="https://example.com/photo.jpg">
+
+            <label>Full Name</label>
+            <input id="fullname" value="fullname"required type="text" placeholder="Enter full name">
+
+            <label>Home Town</label>
+            <input id="hometown" value="hometown" required type="text" placeholder="Enter home town">
+
+            <label>Purpose</label>
+            <input id="purpose"value="purpose" required type="text" placeholder="e.g. Quick appointment note">
+
+            <label>Category</label>
+
+            <div class="categories">
+
+                <label required class="pill emergency">
+                    <input type="radio" name="category" value="emergency">
+                    Emergency
+                </label>
+
+                <label required class="pill important">
+                    <input type="radio" name="category" value="important">
+                    Important
+                </label>
+
+                <label required class="pill urgent">
+                    <input type="radio" name="category" value="urgent">
+                    Urgent
+                </label>
+
+                <label required class="pill norush">
+                    <input type="radio" name="category" value="No Rush">
+                    No Rush
+                </label>
+
+            </div>
+
+            <button type="submit" class="create-btn">
+                
+              createnote
+             </button>
+            <button type="button" class="close-btn">
+                Close
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="cardss.js"></script>
+
+</body>
+</html>
